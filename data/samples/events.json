@@ -1,0 +1,16 @@
+{
+  "_id": {"$oid": "6ae85a70e8b3f05d7c21a014"},
+  "title": "Winter Jazz Night",
+  "category": "concert",
+  "description": "An evening of live jazz with three bands from Astana and Almaty. Doors open one hour before the start.",
+  "organizer": "Steppe Live",
+  "startsAt": {"$date": "2027-01-23T14:00:00Z"},
+  "endsAt": {"$date": "2027-01-23T17:00:00Z"},
+  "status": "published",
+  "venue": {"_id": {"$oid": "6a869b64e8b3f05d7c21a001"}, "name": "Esil Concert Hall", "city": "Astana", "address": "10 Turan Avenue"},
+  "tiers": [
+    {"code": "VIP", "name": "VIP", "price": 45000, "capacity": 200, "available": 63},
+    {"code": "PARTERRE", "name": "Parterre", "price": 25000, "capacity": 1300, "available": 418},
+    {"code": "BALCONY", "name": "Balcony", "price": 12000, "capacity": 1500, "available": 902}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_id": {"$oid": "6a869b64e8b3f05d7c21a001"},
+  "name": "Esil Concert Hall",
+  "city": "Astana",
+  "address": "10 Turan Avenue",
+  "type": "concert_hall",
+  "capacity": 3000
+}

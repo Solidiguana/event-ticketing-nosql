@@ -1,0 +1,15 @@
+{
+  "_id": {"$oid": "6b27daf3e8b3f05d7c21a033"},
+  "orderNumber": "ORD-2026-0071842",
+  "customerId": {"$oid": "6ac20a6ee8b3f05d7c21a02f"},
+  "event": {"_id": {"$oid": "6ae85a70e8b3f05d7c21a014"}, "title": "Winter Jazz Night", "startsAt": {"$date": "2027-01-23T14:00:00Z"}},
+  "status": "paid",
+  "totalAmount": 62000,
+  "payment": {"method": "card", "transactionId": "PAY-9F42C7D1", "paidAt": {"$date": "2026-12-20T13:41:07Z"}},
+  "tickets": [
+    {"code": "TK-8F3K2M9Q", "tierCode": "PARTERRE", "tierName": "Parterre", "price": 25000, "attendeeName": "Aigerim Sadykova", "status": "valid"},
+    {"code": "TK-4X7P1W6D", "tierCode": "PARTERRE", "tierName": "Parterre", "price": 25000, "attendeeName": "Daniyar Omarov", "status": "valid"},
+    {"code": "TK-2R9H5C8N", "tierCode": "BALCONY", "tierName": "Balcony", "price": 12000, "attendeeName": "Madina Omarova", "status": "valid"}
+  ],
+  "createdAt": {"$date": "2026-12-20T13:41:07Z"}
+}

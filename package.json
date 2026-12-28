@@ -1,0 +1,16 @@
+{
+  "name": "event-ticketing-nosql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Event ticketing service on MongoDB: a semester project for Advanced Databases (NoSQL)",
+  "scripts": {
+    "generate": "node data/generate.js",
+    "app": "node --env-file=.env app/index.js"
+  },
+  "engines": {
+    "node": ">=22.24"
+  },
+  "dependencies": {
+    "mongodb": "^8.0.0"
+  }
+}
